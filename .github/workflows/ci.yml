@@ -10,5 +10,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Career-record tests (no dependencies)
-        run: node --experimental-strip-types src/record.test.ts
+      # No dependencies to install: the demo and its NLP module use only
+      # the Node standard library.
+      - name: Run tests (record model + NLP module)
+        run: npm test
+      - name: Run evaluation on fictional held-out data
+        run: npm run eval
