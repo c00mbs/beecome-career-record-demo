@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Beecome demo NLP options",
+  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "_comment": {
+      "type": "string"
+    },
+    "alpha": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "minTokenLength": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "negationWindow": {
+      "type": "integer",
+      "minimum": 0
+    }
+  }
+}

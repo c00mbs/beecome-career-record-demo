@@ -108,3 +108,12 @@ to install):
 npm test
 npm run eval
 ```
+
+## Releases, packages & container
+
+- **Live product:** [beecome.me](https://beecome.me) — this repo is the fictional public demo only; open `index.html` for the demo page (no build step, no dependencies).
+- **Releases:** [github.com/c00mbs/beecome-career-record-demo/releases](https://github.com/c00mbs/beecome-career-record-demo/releases) — history in [`CHANGELOG.md`](CHANGELOG.md) (current version 0.2.0). No GitHub Release has been published yet; the tag-driven release workflow ready to land is in [`docs/RELEASING.md`](docs/RELEASING.md).
+- **Package:** intentionally `private: true` and dependency-free (`package-lock.json` pins an empty dependency tree). Nothing is published to npm; the demo code is read-and-run from source (`npm test`, `npm run eval`, `npm run bench`).
+- **Container:** `docker build -t beecome-demo . && docker run --rm -p 8080:80 beecome-demo`, or `docker compose up`. The image serves only the static demo page. The tag-driven GHCR publish workflow ready to land is in [`docs/RELEASING.md`](docs/RELEASING.md).
+- **Config:** [`config.example.json`](config.example.json) (schema: [`config.schema.json`](config.schema.json)). No secrets or API keys — the demo makes no network calls. `.env*` and `config.json` are git-ignored.
+- **Benchmarks:** `npm run bench` times evidence extraction, Naive Bayes classification, and TF-IDF matching over fictional text on this machine only. Eval accuracy/F1 and their limits are in the table above and [`docs/EVALUATION.md`](docs/EVALUATION.md) — small invented data, not a real-resume claim.

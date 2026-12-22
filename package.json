@@ -8,8 +8,27 @@
     "private": true,
     "scripts": {
         "eval": "node --experimental-strip-types eval/run-eval.ts",
-        "test": "node --experimental-strip-types src/record.test.ts && node --experimental-strip-types src/nlp.test.ts"
+        "test": "node --experimental-strip-types src/record.test.ts && node --experimental-strip-types src/nlp.test.ts",
+        "bench": "node --experimental-strip-types scripts/bench.ts"
     },
     "type": "module",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "author": "Stephanie Coombs (https://github.com/c00mbs)",
+    "homepage": "https://beecome.me",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/c00mbs/beecome-career-record-demo.git"
+    },
+    "bugs": {
+        "url": "https://github.com/c00mbs/beecome-career-record-demo/issues"
+    },
+    "keywords": [
+        "beecome",
+        "career-record",
+        "hr-tech",
+        "nlp",
+        "tf-idf",
+        "naive-bayes",
+        "typescript"
+    ]
 }

@@ -1,0 +1,6 @@
+services:
+  beecome-demo:
+    build: .
+    image: beecome-demo:local
+    ports:
+      - "8080:80"
