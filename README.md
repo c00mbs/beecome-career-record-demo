@@ -85,7 +85,8 @@ screen, rank, or reject people.
 ## Architecture
 ```
 index.html            Static demo page (no dependencies)
-src/record.ts         Typed fictional sample data + evidence-label model
+src/record.ts         Typed fictional sample data, evidence-label model,
+                      and validateRecord structural invariants
 src/nlp.ts            Tokeniser/stemmer, TF-IDF + cosine matching,
                       Naive Bayes classifier, evidence extraction
 src/training-data.ts  50 fictional seed sentences for the classifier
