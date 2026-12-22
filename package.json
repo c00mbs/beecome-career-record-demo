@@ -1,0 +1,15 @@
+{
+    "description": "Sanitized, fictional demonstration of the Beecome Career Record concept, with a deterministic, dependency-free NLP module (TF-IDF matching, Naive Bayes classification, evidence extraction).",
+    "engines": {
+        "node": ">=22.6"
+    },
+    "license": "MIT",
+    "name": "beecome-career-record-demo",
+    "private": true,
+    "scripts": {
+        "eval": "node --experimental-strip-types eval/run-eval.ts",
+        "test": "node --experimental-strip-types src/record.test.ts && node --experimental-strip-types src/nlp.test.ts"
+    },
+    "type": "module",
+    "version": "0.2.0"
+}

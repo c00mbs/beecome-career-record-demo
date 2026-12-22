@@ -1,0 +1,6 @@
+{
+    "_comment": "Example options for src/nlp.ts. Copy the values you need into the options argument of fitTfidf / trainNaiveBayes / extractEvidence / matchResumeToJobs. No secrets belong in this file; the demo makes no network calls and needs no API keys.",
+    "alpha": 1,
+    "minTokenLength": 2,
+    "negationWindow": 4
+}
